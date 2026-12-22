@@ -1,0 +1,12 @@
+{
+  "name": "syncspace-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reference sync backend for the SyncSpace iOS app (zero dependencies).",
+  "main": "src/server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
